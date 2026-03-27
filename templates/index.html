@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>TinDog</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../static/style.css">
+  <link href="https://fonts.googleapis.com/css?family=Unkempt" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js">
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@1,500&display=swap" rel="stylesheet">
+
+  </head>
+
+<body>
+
+  <section id="title">
+
+    <!-- Nav Bar -->
+<div class="container-fluid">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <a class="navbar-brand" >brandname</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#About">About us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#h2team">Team</a>
+            </li>
+  
+            <li class="nav-item">
+              <a class="nav-link active" href="#Contact">Contact us</a>
+            </li>
+          </ul></div>
+  </nav>
+  <div class="row">
+    <div class="col-lg-6 ">
+      <h1>Based on Features estimate the Total Earnings.</h1>
+      <button type="button" class="btn btn-light btn-lg"  href="#detail">Estimate</button>
+    </div>
+    <div class="col-lg-6">
+      <!-- <img class="title-image" src="static/image1.png" alt="iphone-mockup"></div> -->
+    </div>
+  </div>
+</section>
+  <section class="details" id="detail">
+    <h2 style="padding-top:2%;"><center>Estimate Your Earnings<br></center></h2>
+    <center><br>
+        <form action="/predict" id="form" name="regform" method="post">
+            <table>
+                <tr>
+                    <td><b>critical_rating :</b></td>
+                    <td class="fr bc"><input class="rating" type="text" name="name" id="name" placeholder="Give rating for 5"></td>
+                </tr>
+                <tr rowspan="2">
+                    <td><b>is_action :</b></td>
+                    <td class="fr bc r"><span><input type="radio" class="action" name="action" 
+                                value="Yes">Yes</span>
+                                <span><input class="action" type="radio" name="action"
+                                value="No">No</span></td>
+                </tr>
+                <tr rowspan="2">
+                    <td><b>is_exclusive :</b></td>
+                    <td class="fr bc r"><span><input type="radio" class="exclusive" name="exclusive" 
+                            value="Yes">Yes</span><span><input class="exclusive" type="radio" name="exclusive"
+                            value="No">No</span></td>
+                </tr>
+                <tr rowspan="2">
+                    <td><b>is_portable :</b></td>
+                    <td class="fr bc r"><span><input type="radio" class="portable" name="portable" 
+                            value="Yes">Yes</span><span><input class="portable" type="radio" name="portable"
+                            value="No">No</span></td>
+                </tr>
+                <tr rowspan="2">
+                    <td><b>is_role_playing :</b></td>
+                    <td class="fr bc r"><span><input type="radio" class="play" name="play" 
+                                value="Yes">Yes</span><span><input class="play" type="radio" name="play"
+                                value="No">No</span></td>
+                </tr>
+                <tr rowspan="2">
+                    <td><b>is_sequel :</b></td>
+                    <td class="fr bc r"><span><input type="radio" class="seqel" name="seqel" 
+                                value="Yes">Yes</span><span><input class="seqel" type="radio" name="seqel"
+                                value="No">No</span></td>
+                </tr>
+                <tr rowspan="2">
+                    <td><b>suitable_for_kids :</b></td>
+                    <td class="fr bc r"><span><input type="radio" class="kids" name="kids" 
+                                value="Yes">Yes</span><span><input class="kids" type="radio" name="kids"
+                                value="No">No</span></td>
+                </tr>
+                <tr rowspan="2">
+                    <td><b>is_sports :</b></td>
+                    <td class="fr bc r"><span><input type="radio" class="sports" name="sports" 
+                                value="Yes">Yes</span><span><input class="sports" type="radio" name="sports"
+                                value="No">No</span></td>
+                </tr>
+                <tr>
+                    <td><b>unit_price :</b></td>
+                    <td class="fr bc"><input class="d" type="text" name="unit_price" id="unit_price"></td>
+                </tr>
+            </table>
+            <br>
+            <br>
+            <button class="estimate">Estimate</button>
+        </form>
+        <p>Total Earnings will be : {{prediction_text}}</p>
+    </center>
+</section>
+
+<section class="ourteam">
+<!--team-->
+  <h2 id="h2team" style="text-align: center;padding-top: 2.8%;padding-bottom: 2%;">Meet Our Team</h2>
+<div class="container">
+  <div class="row text-center" style="--bs-gutter-x: 2.0rem;">
+
+      <!-- Team item -->
+      <div class="col-xl-3 col-sm-6 mb-5">
+          <div class="bach rounded shadow-sm py-5 px-4"><img src="../static/keerthi.jpg" alt="" width="100" class="img-fluid rounded-circle mb-3 img-thumbnail shadow-sm">
+              <h5 class="mb-0">Killamsetti Keerthi</h5>
+              <ul class="social mb-0 list-inline mt-3">
+                <li class="list-inline-item"><a href="https://www.instagram.com/keerthi_9381/" target="blank">
+                  <img class="alignnone size-full wp-image-1303" src="./static/instagram.jpg" alt="instagram" width="25px" height="25px" />
+                </a></li>
+                <li class="list-inline-item"><a href="https://www.linkedin.com/in/keerthi-killamsetti-157789215/" target="blank">
+                  <img class="alignnone size-full wp-image-1303" src="./static/linkedln.jpg" alt="linkedin" width="25px" height="25px"/>
+                </a></li>
+            </ul>
+          </div>
+      </div>
+
+      <!-- Team item -->
+      <div class="col-xl-3 col-sm-6 mb-5">
+          <div class="bach rounded shadow-sm py-5 px-4"><img src="../static/jhansi.jpg" alt="" width="100" class="img-fluid rounded-circle mb-3 img-thumbnail shadow-sm">
+              <h5 class="mb-0">Katragadda Jhansi</h5>
+              <ul class="social mb-0 list-inline mt-3">
+                <li class="list-inline-item"><a href="https://www.instagram.com/jhansi_katragadda/" target="blank">
+                  <img class="alignnone size-full wp-image-1303" src="./static/instagram.jpg" alt="instagram" width="25px" height="25px" />
+                </a></li>
+                <li class="list-inline-item"><a href="https://www.linkedin.com/in/jhansi-katragadda-bb234b224/" target="blank">
+                  <img class="alignnone size-full wp-image-1303" src="./static/linkedln.jpg" alt="linkedin" width="25px" height="25px"/>
+                </a></li>
+              </ul>
+          </div>
+      </div>
+
+      <!-- Team item -->
+      <div class="col-xl-3 col-sm-6 mb-5">
+          <div class="bach rounded shadow-sm py-5 px-4"><img src="../static/sumanth.jpg" alt="" width="100" class="img-fluid rounded-circle mb-3 img-thumbnail shadow-sm">
+              <h5 class="mb-0">Kusume Sumanth</h5>
+              <ul class="social mb-0 list-inline mt-3">
+                <li class="list-inline-item"><a href="https://www.instagram.com/_hanoch_/" target="blank">
+                  <img class="alignnone size-full wp-image-1303" src="./static/instagram.jpg" alt="instagram" width="25px" height="25px" />
+                </a></li>
+                <li class="list-inline-item"><a href="https://www.linkedin.com/in/sumanth-kusume-9957b6209/" target="blank">
+                  <img class="alignnone size-full wp-image-1303" src="./static/linkedln.jpg" alt="linkedin" width="25px" height="25px"/>
+                </a></li>
+              </ul>
+          </div>
+      </div>
+
+      <!-- Team item -->
+      <div class="col-xl-3 col-sm-6 mb-5">
+          <div class="bach rounded shadow-sm py-5 px-4"><img src="../static/susmitha.jpg" alt="" width="100" class="img-fluid rounded-circle mb-3 img-thumbnail shadow-sm">
+              <h5 class="mb-0">Mallavarapu Susmitha</h5>
+              <ul class="social mb-0 list-inline mt-3">
+                <li class="list-inline-item"><a href="#" target="blank">
+                  <img class="alignnone size-full wp-image-1303" src="./static/instagram.jpg" alt="instagram" width="25px" height="25px" />
+                </a></li>
+                <li class="list-inline-item"><a href="#" target="blank">
+                  <img class="alignnone size-full wp-image-1303" src="./static/linkedln.jpg" alt="linkedin" width="25px" height="25px"/>
+                </a></li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</div>
+    </section>
+ <section class="contact">
+  <h2 id="Contact" style="text-align: center; padding-top: 3px;">Contact Us</h2>
+  <div class="container py-3">
+    <form id="contactForm">
+      <div class="cont">
+      <div class="dif-fields mb-3">
+        <label class="form-label" for="name">Name</label>
+        <input class="form-control" id="name" type="text" placeholder="Name" />
+      </div>
+      <div class="dif-fields mb-3">
+        <label class="form-label" for="emailAddress">Email Address</label>
+        <input class="form-control" id="emailAddress" type="email" placeholder="Email Address" />
+      </div>
+      <div class="msg-field mb-3">
+        <label class="form-label" for="message">Message</label>
+        <textarea class="form-control" id="message" type="text" placeholder="Message" style="height: 8rem;"></textarea>
+      </div>
+    </div>
+      <div class="--bs-gutter-x">
+        <button class="btn btn-primary" type="submit">Submit</button>
+      </div>
+    </form>
+  </div>
+ </section><br><br>
+ 
+</body>
+
+</html>
+
+

@@ -1,0 +1,118 @@
+body{
+    background-color: #d8e2e2;
+}
+#title{
+    background-image:url("bg2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color:white;
+    
+}
+.ourteam{
+    background-image: url(team2.jpg);
+    backdrop-filter: 250px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -1;
+}
+.bach{
+    background-color: #309395;
+}
+.navbar-brand{
+    font-family: Ubuntu;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.navbar{
+    padding-bottom: 4.5rem;
+}
+.nav-item{
+    padding: 0 18px;
+}
+.container-fluid{
+    padding: 2% 10%;
+}
+.title-image{
+    width: 90%;
+    padding-left: 60px;
+    transform: rotate(18deg);
+}
+h1{
+    font-family: "Montserrat-Black";
+    font-size: 3.5rem;
+    line-height: 1.5 ;
+}
+.form{
+    margin-left: 200px;
+}
+.nav-link{
+    font-size: 23px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.nav-link:hover{
+    background-color: rgba(15, 6, 9, 0.45);
+    border-radius: 5rem;
+    transition: 0.2em ease all;
+}
+.social {
+    /* font-size: 25px; */
+    padding:6px 0px;
+    background-color: beige;
+    border-radius: 10px;
+}
+
+.social a {
+    margin:10px 10px 10px 10px;
+}
+
+.social a:hover {
+    color: orange;
+    font-size: 23px;
+}
+
+.btn:hover{
+    border-radius:7rem !important ;
+}
+.contact{
+    background-image: url("contact.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.details{
+    background-image: url(form1.webp);
+    opacity: 0.7;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: black;
+}
+#form{
+    border: 2px solid black;
+    
+    display:inline-block;
+    border-radius:6px;
+    padding:20px 40px;
+    background-color: #cb757540; 
+}
+.r{
+    height: 50px;
+    margin-bottom: 5px;
+}
+input{
+   margin-left: 20px;
+   border: 1px solid black;
+   border-radius: 4px;
+   padding: 5px 15px;
+}
+button{
+    margin-top:3%;
+    margin-bottom: 3%;
+    border:2px solid black;
+    padding: 5px 5px;
+    border-radius: 5px;
+    background-color:  #309395;
+}
+span{
+    margin-left:2%;
+    margin-right: 4%;
+}
